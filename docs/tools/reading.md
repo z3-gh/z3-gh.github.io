@@ -7,7 +7,7 @@
 
 1. 下载安装[Cmbok](https://bluemood.xiaomy.net/)。
 2. 软件自带z-library图书资源，看漫画需导入官方下载地址中的漫画源（txt：云端地址，json：漫画源文件）。
-3. 可导入开源阅读书源看小说：复制  <CopyText text="https://www.yckceo.com/yuedu/shuyuans/json/id/1343.json" tip="点击复制">书源</CopyText>，粘贴到书源仓库，点击从地址导入。
+3. 兼容开源阅读书源，可按需导入：复制  <CopyText text="https://www.yckceo.com/yuedu/shuyuans/json/id/1343.json" tip="点击复制">书源</CopyText>，粘贴到书源仓库，点击从地址导入。
 
 ## 在线阅读
 
