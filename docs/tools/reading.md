@@ -1,13 +1,18 @@
 # 阅读
-
-## Cmbok (PC、Android、iOS)
->一款基于 Flutter 的免费阅读 App，聚合漫画与 z-library 图书资源，支持仿真翻页圆柱卷曲动画、果冻玻璃拟态主题、阅读进度自动记忆、章节离线批量下载与明暗模式自由切换，装一个应用就能满足所有阅读需求。
+## legado-with-MD3 (Android)
+>开源阅读(Legado)项目的Material Design 3风格重构版本。提供简单专注的阅读体验，同时基于开放的阅读源生态，支持听书、漫画、影视等多媒体综合浏览。
 
 ### 快速开始
 
-1. 下载安装[Cmbok](https://bluemood.xiaomy.net/)。
-2. 软件自带z-library图书资源，看漫画需导入官方下载地址中的漫画源（txt：云端地址，json：漫画源文件）。
-3. 兼容开源阅读书源，可按需导入：复制  <CopyText text="https://www.yckceo.com/yuedu/shuyuans/json/id/1343.json" tip="点击复制">书源</CopyText>，粘贴到书源仓库，点击从地址导入。
+1. 下载安装[阅读](https://gh-proxy.com/https://github.com/HapeLee/legado-with-MD3/releases/latest)。
+    ::: tip 下载说明
+        core：基础包，不含本地推理运行时；云端 OCR、AI 识图/翻译可用。
+        comic：漫画增强版，内置本地 OCR、擦字与气泡检测，体积明显更大。
+        arm64-v8a / armeabi-v7a / universal：新设备/老设备/通用版
+    :::
+2. 配置阅读源。
+    - 方法一：点击 [一键导入](yuedu://booksource/importonline?src=https://www.yckceo.com/yuedu/shuyuans/json/id/1340.json)，打开阅读app导入。
+    - 方法二：复制  <CopyText text="https://www.yckceo.com/yuedu/shuyuans/json/id/1340.json" tip="点击复制">书源</CopyText>，粘贴到 我的-书源管理-网络导入。
 
 ## 在线阅读
 
