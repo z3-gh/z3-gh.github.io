@@ -18,10 +18,10 @@ hero:
 ---
 
 <div class="nav-container">
-  <NavCard icon="🚀" title="Github加速" details="解决GitHub打不开、下载慢问题" href="./visit-github" />
+  <NavCard icon="🚀" title="Github加速" details="加速Github访问、下载" href="./visit-github" />
   <NavCard icon="📤" title="传文件" details="快速、跨平台分享文件" href="./send-files" />
-  <NavCard icon="📖" title="阅读" details="看小说、看漫画、看出版书" href="./reading" />
-  <NavCard icon="🎬" title="影视" details="看视频" href="./video" />
-  <NavCard icon="🎵" title="音乐" details="听音乐" href="./music" />
-  <NavCard icon="🎮" title="游戏" details="玩游戏" href="./game" />
+  <NavCard icon="📖" title="阅读" details="小说、漫画、有声书" href="./reading" />
+  <NavCard icon="🎬" title="影视" details="点播、直播" href="./video" />
+  <NavCard icon="🎵" title="音乐" details="音乐软件" href="./music" />
+  <NavCard icon="🎮" title="游戏" details="游戏工具" href="./game" />
 </div>
