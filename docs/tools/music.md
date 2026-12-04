@@ -1,6 +1,7 @@
 # 音乐
 
 ## LX Music（PC、Android）
+
 >免费开源、干净无广告的多平台音乐聚合工具。
 
 ### 快速开始
@@ -9,7 +10,6 @@
 2. 导入音源：设置-自定义源管理-导入-在线导入/本地导入，导入后需勾选音源使其生效。
    - 在线导入：点击复制 <CopyText text="https://zrcdy.dpdns.org/lx/xinghai-music-sourcev3.2.22.js" tip="点击复制">在线音源</CopyText>，粘贴导入。
    - 本地导入：点击[本地音源](https://gh-proxy.com/https://github.com/guoyue2010/lxmusic-/releases/latest)下载最新版压缩包，解压后导入。
-
 
 ## 在线音乐
 >[米兔音乐](https://www.qqmp3.vip/)、
